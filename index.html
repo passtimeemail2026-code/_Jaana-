@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title> My Baby♥️</title>
+
+<style>
+body{
+margin:0;
+font-family:'Segoe UI',sans-serif;
+background:linear-gradient(135deg,#012f34,#044d4f);
+color:#b2f7ef;
+text-align:center;
+overflow:hidden;
+position:relative;
+}
+
+.page{
+display:none;
+height:100vh;
+justify-content:center;
+align-items:center;
+flex-direction:column;
+padding:20px;
+position:relative;
+}
+.active{display:flex;}
+
+h1{
+font-size:2.2em;
+color:#7fffd4;
+text-shadow:0 0 15px rgba(127,255,212,0.6);
+margin-bottom:15px;
+}
+
+p{
+max-width:480px;
+line-height:1.6;
+font-size:1.1em;
+opacity:0;
+margin:12px 0;
+position:relative;
+z-index:2;
+}
+
+/* Animations */
+.slide-left{transform:translateX(-50px);transition:all 0.7s ease;}
+.slide-left.show{opacity:1;transform:translateX(0);}
+.slide-right{transform:translateX(50px);transition:all 0.7s ease;}
+.slide-right.show{opacity:1;transform:translateX(0);}
+.fade-in{opacity:0;transition:opacity 1.2s ease;}
+.fade-in.show{opacity:1;}
+.pop-up{transform:scale(0.7);opacity:0;transition:all 0.6s ease;}
+.pop-up.show{transform:scale(1);opacity:1;}
+.slide-bottom{transform:translateY(30px);opacity:0;transition:all 0.7s ease;}
+.slide-bottom.show{transform:translateY(0);opacity:1;}
+.slide-top{transform:translateY(-30px);opacity:0;transition:all 0.7s ease;}
+.slide-top.show{transform:translateY(0);opacity:1;}
+.typewriter{overflow:hidden;border-right:0.1em solid #7fffd4;white-space:nowrap;opacity:0;}
+.typewriter.show{opacity:1;animation:typing 3s steps(40) forwards;}
+@keyframes typing{from{width:0;}to{width:100%;}}
+
+button{
+margin-top:20px;
+padding:14px 28px;
+border:none;
+border-radius:30px;
+background:#026466;
+color:#fff;
+font-weight:600;
+cursor:pointer;
+box-shadow:0 10px 25px rgba(0,0,0,0.2);
+transition:0.3s;
+z-index:3;
+}
+button:hover{transform:translateY(-2px);}
+
+.box{
+background:rgba(255,255,255,0.05);
+border-radius:20px;
+padding:22px;
+margin:10px;
+backdrop-filter:blur(8px);
+max-width:480px;
+box-shadow:0 10px 25px rgba(0,0,0,0.25);
+position:relative;
+z-index:2;
+}
+
+.final{
+display:none;
+font-size:1.08em;
+line-height:1.5;
+color:#b2f7ef;
+background:rgba(255,255,255,0.08);
+padding:25px 20px;
+border-radius:25px;
+margin-top:15px;
+animation:fade 1s ease;
+position:relative;
+z-index:2;
+}
+
+.float{
+position:fixed;
+font-size:20px;
+animation:floatUp 7s linear infinite;
+pointer-events:none;
+opacity:0.9;
+z-index:1;
+}
+
+@keyframes floatUp{from{transform:translateY(100vh);}to{transform:translateY(-120px) scale(0.8);opacity:0;}}
+
+.hugpair{
+position:fixed;
+font-size:30px;
+display:flex;
+gap:10px;
+pointer-events:none;
+animation:hugMove 6s linear infinite;
+z-index:1;
+}
+@keyframes hugMove{0%{transform:translateY(100vh) scale(0.8);}50%{transform:translateY(40vh) scale(1);}100%{transform:translateY(-120px) scale(1.1);opacity:0;}}
+.hugpair span{display:inline-block;animation:snuggle 1.2s infinite;}
+@keyframes snuggle{0%,100%{transform:translateX(0);}50%{transform:translateX(-5px);}}
+
+.cute{font-size:55px;margin-bottom:10px;animation:bounce 1.5s infinite;}
+@keyframes bounce{0%,100%{transform:translateY(0);}50%{transform:translateY(-8px);}}
+</style>
+</head>
+<body>
+
+<!-- Prelude Page -->
+<div class="page active">
+<h1>Ushi… 🫰🏻</h1>
+<p class="slide-left show">I may not be the best at comforting… but I want to try, just for you, in my own little way ♥️</p>
+<button onclick="n()">Let me try ♥️</button>
+</div>
+
+<!-- Page 1 -->
+<div class="page active">
+<h1>Jaana 🌕</h1>
+<p class="slide-left">Breathe slowly… I’m here, holding your heart gently ♥️</p>
+<p class="slide-right">Close your eyes… feel soft cool comfort surrounding you ♥️</p>
+<p class="slide-left">Nothing else matters now… just let love wrap around you ♥️</p>
+<button onclick="n()">Feel the warmth ♥️ →</button>
+</div>
+
+<!-- Page 2 (summer + period comfort) -->
+<div class="page">
+<div class="box">
+<p class="slide-bottom show">Soft whispers… gentle breezes cooling you down 🩵</p>
+<p class="fade-in show">Every ache and worry melts… I’m here holding space for you 💫 </p>
+<p class="slide-bottom show">Little giggles too 😜… just to make you forget the heat ❤️</p>
+</div>
+<button onclick="n()">Let the love soothe you ♥️ →</button>
+</div>
+
+<!-- Page 3 -->
+<div class="page">
+<div class="box">
+<p class="slide-left show">Warmth in thought, cool comfort in body♥️</p>
+<p class="slide-top show">Imagine gentle arms around you… softer than clouds☁️</p>
+<p class="slide-left show">I’d hug you forever if I could 🫂</p>
+</div>
+<button onclick="n()">Float into calm ♥️ →</button>
+</div>
+
+<!-- Page 4 -->
+<div class="page">
+<div class="box">
+<p class="slide-bottom show">Drift into calm… let every tension slide away✨</p>
+<p class="slide-right show">Feel soft care, gentle hugs, and loving warmth 💌</p>
+<p class="slide-left show">I’m quietly sending love to soothe every ache ♥️</p>
+</div>
+<button onclick="n()"> Breathe and melt ♥️ →</button>
+</div>
+
+<!-- Page 5 (second-last, hugs page) -->
+<div class="page">
+<h1>Hugs only for you 🤫</h1>
+<button onclick="showFinal()"> Come closer tap to get your hug ♥️</button>
+</div>
+
+<!-- Page 6 (final page, pure love) -->
+<div class="page">
+<div class="final" id="final">
+Shhhh… rest in my arms a while ♥️<br><br>
+Soft warmth wrapping around you 🤍<br>
+Gentle, quiet moments just for you 💜<br>
+Breathe slowly… feel safe… feel loved 🩷<br>
+Every beat of my heart is here for you 🩵<br>
+Stay soft, stay warm, stay loved… always ❤️
+</div>
+</div>
+
+<script>
+let i=0,p=document.querySelectorAll(".page");
+
+function n(){
+if(i<p.length-1){
+p[i].classList.remove("active");
+i++;
+p[i].classList.add("active");
+animateParagraphs(p[i]);
+}
+}
+
+function showFinal(){
+p[i].classList.remove("active");
+i++;
+p[i].classList.add("active");
+document.getElementById("final").style.display="block";
+}
+
+function animateParagraphs(page){
+let ps = page.querySelectorAll("p");
+ps.forEach((el,index)=>{
+el.classList.remove("show");
+setTimeout(()=>{el.classList.add("show");}, index*500);
+});
+}
+
+// animate first page paragraphs on load
+animateParagraphs(p[0]);
+
+// floating ♥️ from all sides
+function createFloating(){
+let el=document.createElement("div");
+el.className="float";
+el.innerHTML="🤍";
+el.style.left=Math.random()*100+"%";
+el.style.top=Math.random()*100+"%";
+el.style.fontSize=(12+Math.random()*20)+"px";
+el.style.animationDuration=(4+Math.random()*4)+"s";
+document.body.appendChild(el);
+setTimeout(()=>el.remove(),8000);
+}
+setInterval(createFloating,200);
+
+// hugging pairs with ♥️
+setInterval(()=>{
+let pair=document.createElement("div");
+pair.className="hugpair";
+pair.style.left=Math.random()*90+"%";
+let a=document.createElement("span");
+let b=document.createElement("span");
+a.innerHTML="♥️"; b.innerHTML="♥️";
+pair.appendChild(a); pair.appendChild(b);
+document.body.appendChild(pair);
+setTimeout(()=>pair.remove(),6000);
+},1200);
+</script>
+</body>
+</html>
